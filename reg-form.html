@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css?family=Roboto:100,200,300,regular,500,600,700,800,900,100italic,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic" rel="stylesheet" />
+</head>
+<body>
+    <div id="top"></div>
+    <header>
+        <div class="main-head" id="header-nav">
+            <a href="index.html">
+            <div class="logo" id="header-nav">
+                <img src="images/ronadliel.jpg" id="logo-img">
+                <p class="d">Sharlatan-Drop</p>
+            </div>
+            </a>
+            <nav class="navigation">
+                <p class="d" href="" id="inventik">ИНВЕНТАРЬ</p>
+                <p href="" class="d" id="moneyMore">ЗАРАБОТАТЬ ДЕНЕГ</p>
+                <p id="online-status" class="d">ТЕКУЩИЙ ОНЛАЙН:</p>
+            </nav>
+            <div id="balance">
+                <p class="d" id="balanceUser">БАЛАНС: <span id="fact-balance">0$</span></p>
+            </div>
+            <div class="reg-logo">
+                <a href="images/noAvatar.jpg" id="profileSite">
+                <div class="logich">
+                <img src="" class="steam" id="avatarDisplay">
+                <p class="nameProfileInFuture">Войти</p>
+                </div>
+                </a>
+            </div>
+        </div>
+    </header>
+    <main>
+       <div class="form-account" id="formAccount">
+    <form class="form-div" id="formDiv">
+        <input id="name" type="text" placeholder="Ник">
+        <input id="password" type="password" placeholder="Пароль">
+        <input id="passwordAuth" type="password" placeholder="Подтверждение пароля">
+        <div class="checkboxes">
+        <label for="image">Фото профиля</label>
+        <input type="file" accept="image/*" id="profileimg">
+        </div>
+        <input type="email" id="eMail" placeholder="Электронная почта">
+        <div class="checkboxes">
+            <input type="checkbox" id="remember">
+            <label for="remember">Запомнить меня</label>
+        </div>
+        <div class="checkboxes">
+            <input type="checkbox" id="ageVerification" required>
+            <label for="ageVerification">Нажимая на эту кнопку вы подтверждаете что вам исполнилось 18 лет</label>
+        </div>
+        <div class="checkboxes">
+            <input type="checkbox" id="politicalAgree" required>
+            <label for="politicalAgree">Вы согласны с политикой <a href="https://max.ru">конфиденциальности</a></label>
+        </div>
+        <button type="submit">Зарегистрироваться</button>
+    </form>
+</div>
+        <div id="overlay"></div>
+        <script src="hw_script.js"></script>
+        <script src="flappy.js"></script>
+        </main>
+</body>
+</html>
